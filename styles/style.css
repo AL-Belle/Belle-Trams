@@ -1,0 +1,29 @@
+
+h1 {
+  color: #E0B0FF;
+  text-shadow: 1px 1px 0 #333333ff; color: #E0B0FF;"
+}
+
+h2 {
+  color: #E0B0FF;
+  font-size: 60px;
+  text-align: center;
+  margin: 0 auto;
+  padding: 20px 0;
+  text-shadow: 1px 1px 0 #333333ff;
+}
+html {
+  background-color: #f9f9f9f9;
+}
+body {
+
+  padding: 0 20px 20px 100px;
+}
+p {
+    padding: 0 0px 0px 0px;
+}
+
+.done {
+  color: darkseagreen;
+  text-decoration: line-through solid black 2px;
+}
